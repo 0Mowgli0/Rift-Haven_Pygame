@@ -1,19 +1,19 @@
 {
-  "character": "knight",
+  "character": "ranger",
   "stats": {
-    "hp": 50,
-    "max_hp": 120,
-    "attack": 12,
-    "defense": 4,
-    "speed": 150
+    "hp": 51,
+    "max_hp": 80,
+    "attack": 7,
+    "defense": 1,
+    "speed": 200
   },
   "position": {
-    "area": "home",
-    "x": 621,
-    "y": 626
+    "area": "void_rift",
+    "x": 624.0956865013713,
+    "y": 309.7159836444182
   },
   "inventory": {
-    "gold": 281,
+    "gold": 1080,
     "equipped": "rusty_sword",
     "weapons": {
       "rusty_sword": {
@@ -22,32 +22,51 @@
     },
     "items": [
       {
-        "id": "magma_core",
-        "qty": 2
+        "id": "bat_wing",
+        "qty": 13
+      },
+      {
+        "id": "bone_shard",
+        "qty": 13
+      },
+      {
+        "id": "slime_gel",
+        "qty": 7
+      },
+      {
+        "id": "magma_golem",
+        "qty": 1
+      },
+      {
+        "id": "frost_titan",
+        "qty": 1
+      },
+      {
+        "id": "imp_ember",
+        "qty": 7
+      },
+      {
+        "id": "moss_ancient",
+        "qty": 1
+      },
+      {
+        "id": "void_warden",
+        "qty": 1
       }
     ],
     "trophies": [
-      "magma_golem"
+      "magma_golem",
+      "frost_titan",
+      "moss_ancient",
+      "void_warden"
     ]
   },
-  "chest_home": [
-    {
-      "id": "health_potion",
-      "qty": 2
-    },
-    {
-      "id": "magma_core",
-      "qty": 1
-    }
-  ],
+  "chest_home": [],
   "unlocked_characters": [
     "knight",
     "mage",
-    "ranger",
-    "rogue"
+    "ranger"
   ],
-  "rescued_npcs": [
-    "prisoner"
-  ],
-  "time": "2026-11-25 15:05"
+  "rescued_npcs": [],
+  "time": "2026-11-26 16:35"
 }
