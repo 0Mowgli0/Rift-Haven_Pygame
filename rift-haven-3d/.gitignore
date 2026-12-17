@@ -1,0 +1,4 @@
+# Godot cache and editor-generated files
+.godot/
+export/
+screenshots/
